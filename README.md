@@ -114,19 +114,21 @@ A Java-based collection of programming exercises focused on developing algorithm
 - [View Source Code](https://github.com/Pharinath765/DSA_practice)
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Pharinath765&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Pharinath765&show_icons=true&theme=tokyonight&hide_border=true&line_height=27" />
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pharinath765&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pharinath765&layout=compact&langs_count=4&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
 <img width="65%" src="https://streak-stats.demolab.com?user=Pharinath765&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 
 ---
