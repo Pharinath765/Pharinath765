@@ -56,7 +56,7 @@ I'm looking forward to contributing to meaningful software projects, learning fr
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,js,react" />
+<img src="https://skillicons.dev/icons?i=java,js,python" />
 
 ### Web Development
 
