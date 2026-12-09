@@ -113,19 +113,21 @@ A Java-based collection of programming exercises focused on developing algorithm
 - Focus: Java, Data Structures and Algorithms
 - [View Source Code](https://github.com/Pharinath765/DSA_practice)
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pharinath765&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Pharinath765&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pharinath765&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pharinath765&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
 <img width="65%" src="https://streak-stats.demolab.com?user=Pharinath765&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 ---
 
