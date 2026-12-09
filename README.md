@@ -72,48 +72,46 @@ I'm looking forward to contributing to meaningful software projects, learning fr
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+A selection of projects where I turn ideas into practical software solutions.
 
-### 📁 FileConquer
+### 01. 📁 FileConquer
+**A Smarter Way to Handle Files**
 
-A file conversion and utility platform designed to make everyday file tasks simple and accessible.
+A file conversion and utility platform designed to simplify everyday file operations through a unified experience.
 
-**Status:** Currently in development.
-
-</td>
-<td width="50%">
-
-### 💇 Sujatha Spa & Saloon
-
-A full-stack salon website with customer booking and an admin approval system.
-
-[View Repository](https://github.com/Pharinath765/Sujatha-Spa-Saloon1)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🖼️ OptiPic Image Compressor
-
-A web application focused on image resizing and compression.
-
-</td>
-<td width="50%">
-
-### ☕ DSA Practice
-
-Java-based programming practice focused on Data Structures and Algorithms.
-
-[View Repository](https://github.com/Pharinath765/DSA_practice)
-
-</td>
-</tr>
-</table>
+- Focus: File conversion, processing and utility tools
+- Status: Currently in development
 
 ---
+
+### 02. 💇 Sujatha Spa & Saloon
+**End-to-End Salon Booking Management**
+
+A full-stack web application that enables customers to book salon services and allows administrators to manage and approve appointments.
+
+- Focus: Booking workflows and admin management
+- Status: Completed and deployed
+- [View Source Code](https://github.com/Pharinath765/Sujatha-Spa-Saloon1)
+
+---
+
+### 03. 🖼️ OptiPic Image Compressor
+**Making Image Optimization Simple**
+
+A web application focused on image compression and resizing, designed to make image optimization accessible.
+
+- Focus: Image processing and optimization
+- [View Repository](https://github.com/Pharinath765)
+
+---
+
+### 04. ☕ DSA Practice
+**Building Strong Problem-Solving Foundations**
+
+A Java-based collection of programming exercises focused on developing algorithmic thinking and problem-solving skills.
+
+- Focus: Java, Data Structures and Algorithms
+- [View Source Code](https://github.com/Pharinath765/DSA_practice)
 
 ## 📊 GitHub Statistics
 
